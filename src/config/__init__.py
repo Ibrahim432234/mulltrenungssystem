@@ -1,0 +1,4 @@
+"""
+Konfigurationsmodul
+"""
+from .config import *
